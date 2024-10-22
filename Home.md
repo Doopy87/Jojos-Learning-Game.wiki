@@ -42,3 +42,37 @@ Jojo's Learning Game is a web-based game designed to teach spelling and reading 
 1. **Clone the Repository**:
    ```bash
    git clone https://github.com/Doopy87/jojo-learning-game.git
+
+How to Play
+Spelling: Jojo is presented with a word to spell. Jojo types the word and submits it.
+Hints: If Jojo gets the spelling wrong, the game offers a hint, such as revealing the first letter.
+Reading Comprehension: After spelling a word, Jojo answers questions about short sentences.
+Achievements: Stars are awarded for correct answers. Jojo can track progress with stars and achievements.
+Reset: The game can be reset at any time using the Reset Game button.
+Roadmap
+Here are the planned features and improvements for future versions of Jojo's Learning Game:
+
+Version 1.2:
+More challenging vocabulary words.
+Expanded reading comprehension with longer sentences.
+Speech input to allow Jojo to answer questions verbally.
+Version 2.0:
+Mini-games between levels to reinforce learning.
+More achievements and badges for motivation.
+Multi-language support for bilingual learning.
+Contributing
+We welcome contributions from the community! Whether you want to improve the game or add new features, feel free to:
+
+Fork the repository.
+Make your changes.
+Submit a pull request for review.
+Please refer to the [Contribution Guide](https://github.com/Doopy87/Jojos-Learning-Game/wiki/Home/_edit#) for more details on how to get started.
+
+License
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/Doopy87/Jojos-Learning-Game/wiki/Home/_edit#) file for details.
+
+Contact
+If you have any questions, suggestions, or feedback, feel free to reach out:
+
+Email: alparziale87@gmail.com
+GitHub: [@Doopy87](https://github.com/Doopy87)
